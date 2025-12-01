@@ -1,0 +1,8 @@
+Simple Report (for submission)
+------------------------------
+- Problem: One-step ahead forecasting on synthetic multivariate series.
+- Model: PyTorch LSTM with Self-Attention (described in src/model.py).
+- Baseline: Use a simple persistence model (predict last observed value).
+- Metrics: RMSE, MAE, Directional Accuracy (code in src/evaluate.py).
+- Explainability: Integrated Gradients (Captum) and SHAP (scripts included).
+- Notes: Tune epochs, hidden_dim, seq_len and learning rate to improve results.
